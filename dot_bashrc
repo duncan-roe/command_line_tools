@@ -83,6 +83,7 @@ alias pc1='ping -c1'
 alias c=cat
 alias WG='wget -N -nd --show-progress --progress=bar'
 alias ST='strace -e trace=file'
+alias  sudo=""
 [ -t 0 ] && stty erase ^? kill ^u
 shopt -u sourcepath
 shopt -s checkwinsize
