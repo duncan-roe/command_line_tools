@@ -1,12 +1,7 @@
 #!/bin/sh
+#set -x
 if [ -n "$SHLVL" ];then
-  i=$(uname)
-  if [ $i = Linux -o ${i::6} = CYGWIN ];then
-    i=$(expr $SHLVL - 1)
-  else
-    i=$SHLVL
-  fi
-  echo "At shell level $i"
+  echo "At shell level $SHLVL"
 else
   echo '$SHLVL not set'
 fi

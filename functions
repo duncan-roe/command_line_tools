@@ -90,5 +90,5 @@ jxt(){
   [ $# -eq 1 ]||{ echo 'jxt histfile arg missing!' >&2; return; }
   HISTFILE=~/histfiles/$1
   history -c;history -r
-  . ~/.bashrc
+  . ~dunc/.bashrc
 }
