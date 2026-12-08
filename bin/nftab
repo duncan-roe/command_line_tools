@@ -1,0 +1,2 @@
+#!/bin/sh
+rlog /etc/nftables.conf|head -n22|q -i"fm+g^Jl^*revision^J^NC^NU^F^L^NM^<1577>^[l^*revision^J^NC^NU^F^L^NM^<1576>^[a^J^[d1 - -1^Jn4015 rcsdiff -r^ND^N^<1576> -r^ND^N^<1577> /etc/nftables.conf|head -n5^Ja^J^ND^N^<4014>^[g1^Jn7000 3600^J^<PSH 0>l 'ip protocol gre ip saddr'^J^NC^NU^[g-1^Jl packets^J ^F^L^G ^K^NM^<7000>^[^<PSH 0>l 'ip protocol gre ip saddr'^J^NC^NU^[g-1^Jl packets^J ^F^L^G ^K^NM^<7000>^[^<PSH 0>^<SUB>^<DIV>^<POP 0>^[a^J^[d1 - -1^Ja^J^JDropping ^ND^N^<7000> packets per second^J^J^[" 2>/dev/null
